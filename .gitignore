@@ -1,0 +1,57 @@
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NUnit / .NET test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Code coverage
+coverage/
+coverage.cobertura.xml
+*.opencover.xml
+
+# Selenium screenshots and logs
+Screenshots/
+screenshots/
+Logs/
+logs/
+*.log
+
+# Selenium temporary files
+selenium-manager/
+chromedriver.log
+geckodriver.log
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.Development.local.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# NuGet packages
+*.nupkg
+packages/
